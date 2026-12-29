@@ -25,6 +25,7 @@ A terminal-based Python application that fetches and displays live weather data 
 
 1. Clone this repository and open the project folder:
    ```bash
+   git clone https://github.com/Sadhanprabhu/weather-api-cli.git
    cd weather-api-cli
    ```
 2. Create and activate a virtual environment:
