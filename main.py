@@ -42,7 +42,7 @@ def fetch_open_meteo():
 def fetch_openweather(city=DEFAULT_CITY):
     api_key = os.getenv("OPENWEATHER_API_KEY")
 
-    if not api_key or api_key == "paste_your_real_key_here" or api_key == "your_openweather_api_key_here":
+    if not api_key or api_key == "your_openweather_api_key_here":
         print("\nOPENWEATHER_API_KEY is missing or still a placeholder in .env.")
         return
 
